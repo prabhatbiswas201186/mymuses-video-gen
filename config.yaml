@@ -1,0 +1,62 @@
+# MyMUSES Brand Configuration
+
+brand:
+  name: "MyMUSES"
+  category: "Female Fashion Clothing"
+  primary_color: "#FF69B4"  # Hot Pink
+  secondary_color: "#FFFFFF"  # White
+  accent_color: "#333333"  # Dark Gray
+
+video:
+  resolution: "4K"  # 3840 × 2160
+  width: 3840
+  height: 2160
+  aspect_ratio: "21:9"
+  fps: 30
+  duration: 15  # seconds
+  codec: "libx264"
+  preset: "medium"  # ultrafast, superfast, veryfast, faster, fast, medium, slow, slower, veryslow
+
+text:
+  font_family: "Arial"
+  font_size: 120
+  product_name_size: 140
+  description_size: 80
+  color: "#FFFFFF"
+  shadow: true
+  shadow_color: "#000000"
+  shadow_offset: 5
+  opacity: 1.0
+
+transitions:
+  type: "fade"  # fade, zoom, slide, rotate, dissolve
+  duration: 0.5  # seconds
+  easing: "ease_in_out"  # linear, ease_in, ease_out, ease_in_out
+
+audio:
+  enable_music: true
+  music_volume: 0.6
+  fade_in_duration: 1.0
+  fade_out_duration: 1.0
+  voiceover: false
+
+effects:
+  enable_particles: false
+  enable_bokeh: false
+  enable_blur_background: true
+  blur_intensity: 10
+
+output:
+  directory: "./videos"
+  format: "mp4"
+  quality: "high"  # low, medium, high
+  bitrate: "25M"  # for 4K
+
+template_settings:
+  default_template: "elegant_fade"
+  available_templates:
+    - "elegant_fade"
+    - "dynamic_zoom"
+    - "split_screen"
+    - "minimal_modern"
+    - "carousel_rotate"
